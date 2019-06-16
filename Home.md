@@ -13,3 +13,8 @@ Welcome to the Word_Embedding_Wiki wiki!
 
 ### survey
 - https://arxiv.org/pdf/1801.09536.pdf
+
+# Embedding Layers
+
+2019
+[Convolution–deconvolution word embedding: An end-to-end multi-prototype fusion embedding method for natural language processing](https://www.sciencedirect.com/science/article/pii/S1566253518306171)
