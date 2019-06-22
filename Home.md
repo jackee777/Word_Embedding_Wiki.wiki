@@ -12,11 +12,12 @@ Welcome to the Word_Embedding_Wiki!
 - [Efficient Non-parametric Estimation of
 Multiple Embeddings per Word in Vector Space](https://arxiv.org/pdf/1504.06654v1.pdf)
     - DETAIL
-This paper's methods, MSSG and NP-MSSG, get sense embeddings by dynamic clustering in learning the Skip-Gram Negative Sampling model.
+This paper's methods, MSSG and NP-MSSG, get word sense embeddings by dynamic clustering in learning the Skip-Gram Negative Sampling model.
     - CODE
 [original github](https://github.com/yauhen-info/NP-MSSG) and [mycode](https://github.com/jackee777/ms2vec)
 
 - [De-Conflated Semantic Representations](http://www.pilevar.com/taher/pubs/Pilehvar_Collier_EMNLP2016.pdf)
+    - DETAIL This survey shows to use the structure of WordNet can learn word sense embeddings. This research uses Personalized Pagerank to capture information in WordNet and transfer pre-trained word vectors into word sense vectors.
     - SITES [DeConf page](https://pilehvar.github.io/deconf/)
 ### survey
 - https://arxiv.org/pdf/1805.04032.pdf
