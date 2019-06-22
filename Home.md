@@ -9,6 +9,15 @@ Welcome to the Word_Embedding_Wiki!
 
 ## Word Sense Embeddings
 
+- [Efficient Non-parametric Estimation of
+Multiple Embeddings per Word in Vector Space](https://arxiv.org/pdf/1504.06654v1.pdf)
+    - DETAIL
+This paper's methods, MSSG and NP-MSSG, get sense embeddings by dynamic clustering in learning the Skip-Gram Negative Sampling model.
+    - CODE
+[original github](https://github.com/yauhen-info/NP-MSSG) [mycode](https://github.com/jackee777/ms2vec)
+
+- [De-Conflated Semantic Representations](http://www.pilevar.com/taher/pubs/Pilehvar_Collier_EMNLP2016.pdf)
+    - SITES [DeConf page](https://pilehvar.github.io/deconf/)
 ### survey
 - https://arxiv.org/pdf/1805.04032.pdf
 
@@ -19,6 +28,10 @@ Welcome to the Word_Embedding_Wiki!
 
 # Embedding Layers
 
+2018
+
+
 2019
+- [Convolution–deconvolution word embedding: An end-to-end multi-prototype fusion embedding method for natural language processing](https://www.sciencedirect.com/science/article/pii/S1566253518306171)
+    - DETAIL
 This research shows using CNN techniques such as convolution and deconvolution may be useful to guess the meaning of words. This research is similar to attention structures and some CNN analogy techniques I think.
-[Convolution–deconvolution word embedding: An end-to-end multi-prototype fusion embedding method for natural language processing](https://www.sciencedirect.com/science/article/pii/S1566253518306171)
