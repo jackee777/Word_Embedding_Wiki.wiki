@@ -14,7 +14,7 @@ Multiple Embeddings per Word in Vector Space](https://arxiv.org/pdf/1504.06654v1
     - DETAIL
 This paper's methods, MSSG and NP-MSSG, get sense embeddings by dynamic clustering in learning the Skip-Gram Negative Sampling model.
     - CODE
-[original github](https://github.com/yauhen-info/NP-MSSG) [mycode](https://github.com/jackee777/ms2vec)
+[original github](https://github.com/yauhen-info/NP-MSSG) and [mycode](https://github.com/jackee777/ms2vec)
 
 - [De-Conflated Semantic Representations](http://www.pilevar.com/taher/pubs/Pilehvar_Collier_EMNLP2016.pdf)
     - SITES [DeConf page](https://pilehvar.github.io/deconf/)
